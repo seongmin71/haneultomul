@@ -1,0 +1,153 @@
+body {
+    margin: 0;
+    background-color: white;
+    font-family: sans-serif;
+    overflow-x: hidden;
+}
+
+h1 {
+    margin: 0;
+    padding: 3vw;
+    background-color: dodgerblue;
+    color: white;
+}
+
+h2 {
+    margin: 0 0 2vw;
+    color: white;
+}
+
+section {
+    padding: 3vw;
+    text-align: center;
+}
+
+.sky {
+    background-image: url(images/sky.jpg);
+    background-size: cover;
+}
+
+.land {
+    background-image: url(images/land.jpg);
+    background-size: cover;
+}
+
+.shore {
+    background-image: url(images/shore.jpg);
+    background-size: cover;
+    background-position: bottom;
+}
+
+.water {
+    background-image: url(images/water.jpg);
+    background-size: cover;
+    background-position: top;
+}
+
+section div {
+    position: relative;
+    display: inline-block;
+    margin: 0.5vw;
+    vertical-align: bottom;
+}
+
+section img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+section p {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0.4vw;
+    box-sizing: border-box;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    line-height: 1.2;
+    text-align: center;
+}
+
+section div:hover img {
+    visibility: hidden;
+}
+
+section div:hover p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.xl p { font-size: 2vw; }
+.l p { font-size: 1.5vw; }
+.m p { font-size: 1.1vw; }
+.s p { font-size: 0.9vw; }
+
+.xl {
+    width: 14vw;
+}
+
+.l {
+    width: 10vw;
+}
+
+.m {
+    width: 7vw;
+}
+
+.s {
+    width: 4.5vw;
+}
+
+@media screen and (max-width: 1000px) {
+    .xl p { font-size: 3vw; }
+    .l p { font-size: 2.2vw; }
+    .m p { font-size: 1.6vw; }
+    .s p { font-size: 1.3vw; }
+
+    .xl {
+        width: 21vw;
+    }
+
+    .l {
+        width: 15vw;
+    }
+
+    .m {
+        width: 10.5vw;
+    }
+
+    .s {
+        width: 7vw;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .xl p { font-size: 5vw; }
+    .l p { font-size: 3.8vw; }
+    .m p { font-size: 2.8vw; }
+    .s p { font-size: 2.2vw; }
+
+    .xl {
+        width: 36vw;
+    }
+
+    .l {
+        width: 26vw;
+    }
+
+    .m {
+        width: 18vw;
+    }
+
+    .s {
+        width: 12vw;
+    }
+
+}
